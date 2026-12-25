@@ -1,1 +1,100 @@
-<!doctype html><meta charset=utf-8><title>ChenDeepSleep</title><body style="background:#10152d;color:white;text-align:center;padding:20vh 0"><h1>ChenDeepSleep</h1><a style="color:#cbbfff" href="https://github.com/555kkk666/astral-vault/tree/projects">浏览我的作品集 ↗</a>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ChenDeepSleep 的个人作品集。在浏览器里泛舟、登塔、骑行，探索云端城堡和滨河山城。">
+<title>ChenDeepSleep · 个人作品集</title>
+<link rel="icon" href="moon.svg">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#090e22;color:#faf7ff;font:16px/1.65 "Microsoft YaHei","PingFang SC",sans-serif}
+body,h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd69e;outline-offset:5px}
+.wrap{width:min(84%,1210px);margin:auto}
+.hero{position:relative;isolation:isolate;height:clamp(550px,44.44vw,850px);overflow:hidden;background:#101332}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-2;background:url(lake.png) 72% 50% /cover no-repeat;image-rendering:pixelated}
+.hero:after{z-index:-1;background:linear-gradient(90deg,#090d29c9,#1213398a 34%,transparent 65%),linear-gradient(transparent 86%,#090e22)}
+nav,footer,.row,.actions,.brand,.links,.primary,.gh{display:flex;align-items:center}
+nav,footer,.row{justify-content:space-between}
+nav{height:86px}
+.brand{font:bold 21px monospace;gap:12px;letter-spacing:-1px}
+.brand img{width:32px}
+.links{gap:36px;font-size:15px}
+.links a:hover,footer a:hover,.more:hover{color:#ffd794}
+.gh{gap:9px}
+.gh svg{width:19px;fill:currentColor}
+.intro{position:absolute;top:47%;transform:translateY(-50%)}
+.hello{font-size:clamp(18px,1.6vw,24px);font-weight:600;letter-spacing:.07em;color:#ffddaa}
+h1{font:800 clamp(45px,5.65vw,94px)/1.16 Arial,sans-serif;letter-spacing:-.06em;margin:9px 0 14px;text-shadow:0 4px 0 #403263}
+.intro p{color:#f4eefc;font-size:clamp(16px,1.28vw,22px);text-shadow:0 1px 5px #111431}
+.actions{margin-top:31px;gap:27px}
+.primary{background:#ffda9f;color:#231b37;box-shadow:0 4px #b67c77;border-radius:8px;height:46px;padding:0 23px;gap:18px;font-weight:bold}
+.primary:hover{background:#ffe7c1;transform:translateY(-2px)}
+.primary span{font-size:21px}
+.spark{position:absolute;color:#fff3cb;animation:blink 3s ease-in-out infinite;pointer-events:none}
+@keyframes blink{50%{opacity:.12;transform:scale(.45)}}
+#works{padding-top:44px}
+h2{font-size:30px;letter-spacing:.035em}
+h2:before{content:'✦';font-size:24px;color:#ffd598;margin-right:13px}
+.filters{display:flex;gap:6px}
+button{color:#b8bbd8;font:inherit;font-size:15px;cursor:pointer;border:0;border-radius:30px;background:none;padding:5px 17px}
+button[aria-pressed=true]{background:#302c53;color:#e0d5ff}
+button:hover{color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 24px;margin:26px 0 38px}
+article img{width:100%;aspect-ratio:1.6;display:block;border-radius:14px;transition:transform .25s}
+article a:hover img{transform:translateY(-5px)}
+h3{font-size:21px;margin:14px 0 3px}
+h3 span{float:right;color:#b8abdf;font-weight:400}
+article p,#about p,footer{color:#b3b8d2;font-size:15px}
+.more{color:#d9cbff}
+#about{border-top:1px solid #272c46;margin-top:62px;padding:52px 0}
+#about p{max-width:690px;line-height:2;margin:16px 0}
+footer{border-top:1px solid #272c46;padding:26px 0;font-size:13px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}.wrap{width:89%}.links{gap:22px}}
+@media(max-width:700px){
+.hero{height:660px;background:linear-gradient(#0d1030,#171940)}
+.hero:before{top:auto;height:390px;background-position:77% bottom}
+.hero:after{background:linear-gradient(#0d103000 32%,#15183c 41%,transparent 52%,transparent 93%,#090e22)}
+nav{height:66px}.brand{font-size:16px;gap:6px}.brand img{width:24px}.links{gap:17px;font-size:14px}.links .gh{display:none}
+.intro{transform:none;top:105px}.hello{font-size:17px}h1{font-size:min(11vw,65px);margin:7px 0 11px}.intro p{font-size:14px}.actions{margin-top:22px;font-size:14px}.primary{height:41px;padding:0 19px}
+.row{align-items:start;flex-direction:column;gap:12px}h2{font-size:25px}#works{padding-top:25px}button{font-size:14px;padding:4px 14px}
+.grid{grid-template-columns:1fr;gap:29px;margin-top:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spark{animation:none}article img{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+<nav class="wrap"><a class="brand" href="#home"><img alt="" src="moon.svg">DeepSleep</a>
+<div class="links"><a href="#home">首页</a><a href="#works">作品</a><a href="#about">关于我</a><a class="gh" href="https://github.com/555kkk666/astral-vault/tree/projects">作品库 ↗</a></div></nav>
+<div class="wrap"><div class="intro"><div class="hello">你好，我是</div><h1>ChenDeepSleep</h1>
+<p>我用代码搭建小世界，做游戏，也做 3D 场景。</p>
+<div class="actions"><a class="primary" href="#works">探索作品 <span>↓</span></a><a class="gh" href="https://github.com/555kkk666"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .4A12 12 0 0 0 8.2 23.8c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.7-1.4-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.4 3.5 1.1.1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-6A4.7 4.7 0 0 1 5.6 8.5c-.1-.3-.5-1.6.2-3.3 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .2 3.3a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .4Z"/></svg>GitHub</a></div></div></div>
+</header>
+<main class="wrap">
+<section id="works"><div class="row"><h2>精选作品</h2><div class="filters" aria-label="作品分类"><button aria-pressed="true">全部</button><button aria-pressed="false">小游戏</button><button aria-pressed="false">3D 场景</button></div></div>
+<div class="grid"></div>
+<a class="more" href="https://github.com/555kkk666/astral-vault/tree/projects">在 GitHub 查看完整作品集 ↗</a>
+</section>
+<section id="about"><h2>关于我</h2><p>我喜欢琢磨一个地方走进去会是什么样子。比如云上的城堡，从哪座桥能看到月亮？又比如一座沿河而建的山城，入夜后会先亮起哪盏灯？</p><p>这里收录了我的一些尝试。点开封面就能在浏览器里体验。想看看我做的其他东西，还可以去 GitHub 翻翻月白桌宠和雨后街巷的源码。</p>
+<a class="more" href="https://github.com/555kkk666/astral-vault/tree/projects/yuebai">月白桌宠 ↗</a>　 <a class="more" href="https://github.com/555kkk666/astral-vault/tree/projects/after-rain">雨后街巷 ↗</a></section>
+</main>
+<footer class="wrap">© 2026 ChenDeepSleep<a href="#home">回到顶部 ↑</a></footer>
+<script>
+const projects=[
+['duyueyao','渡月谣','点亮一盏船灯，划过月下的星河。',1],
+['castle-above-clouds','云端之上','飞过浮空小屋，沿木栈道探索云中城堡。',2],
+['ninja-ascent','疾影 · 忍者登塔','拖动瞄准，松手起跳，在两面墙之间攀升。',1],
+['pelican-ride','白鹈骑行社','骑上单车，沿着松湾的湖岸兜一圈。',1],
+['river-valley','滨河山城','转动地形沙盘，看桥梁和高架在夜里亮起。',2],
+['center-snake','中心蛇','蛇头留在屏幕中央，整张地图随你移动。',1]];
+document.querySelector('.grid').innerHTML=projects.map(([id,title,desc,type])=>'<article data-type="'+type+'"><a href="'+id+'/index.html"><img src="'+id+'.jpg" alt=""><h3>'+title+'<span>↗</span></h3><p>'+desc+'</p></a></article>').join('');
+const buttons=document.querySelectorAll('button');
+buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(v=>v.setAttribute('aria-pressed',v===b));document.querySelectorAll('article').forEach(a=>a.hidden=!!i&&+a.dataset.type!==i)});
+for(let [x,y] of [[26,11],[61,21],[82,26],[51,17],[91,13],[6,40],[66,54],[39,7]]){
+let s=document.createElement('span');s.className='spark';s.setAttribute('aria-hidden','true');s.innerText='✦';s.style.cssText='left:'+x+'%;top:'+y+'%;animation-delay:-'+x/7+'s;font-size:'+ (x%8+7)+'px';document.querySelector('header').append(s)}
+</script>
+</body></html>
+
