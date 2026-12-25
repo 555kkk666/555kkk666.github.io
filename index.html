@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ChenDeepSleep 的个人作品集。在浏览器里泛舟、登塔、骑行，探索云端城堡和滨河山城。">
+<meta name="description" content="ChenDeepSleep 的个人作品集。在浏览器里泛舟、骑行，探索云端城堡和滨河山城。">
 <title>ChenDeepSleep · 个人作品集</title>
 <link rel="icon" href="moon.svg">
 <style>
@@ -42,7 +42,7 @@ h2:before{content:'✦';font-size:24px;color:#ffd598;margin-right:13px}
 button{color:#b8bbd8;font:inherit;font-size:15px;cursor:pointer;border:0;border-radius:30px;background:none;padding:5px 17px}
 button[aria-pressed=true]{background:#302c53;color:#e0d5ff}
 button:hover{color:white}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 24px;margin:26px 0 38px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:38px 24px;margin:26px 0 38px}
 article img{width:100%;aspect-ratio:1.6;display:block;border-radius:14px;transition:transform .25s}
 article a:hover img{transform:translateY(-5px)}
 h3{font-size:21px;margin:14px 0 3px}
@@ -86,10 +86,8 @@ nav{height:66px}.brand{font-size:16px;gap:6px}.brand img{width:24px}.links{gap:1
 const projects=[
 ['duyueyao','渡月谣','点亮一盏船灯，划过月下的星河。',1],
 ['castle-above-clouds','云端之上','飞过浮空小屋，沿木栈道探索云中城堡。',2],
-['ninja-ascent','疾影 · 忍者登塔','拖动瞄准，松手起跳，在两面墙之间攀升。',1],
 ['pelican-ride','白鹈骑行社','骑上单车，沿着松湾的湖岸兜一圈。',1],
-['river-valley','滨河山城','转动地形沙盘，看桥梁和高架在夜里亮起。',2],
-['center-snake','中心蛇','蛇头留在屏幕中央，整张地图随你移动。',1]];
+['river-valley','滨河山城','转动地形沙盘，看桥梁和高架在夜里亮起。',2]];
 document.querySelector('.grid').innerHTML=projects.map(([id,title,desc,type])=>'<article data-type="'+type+'"><a href="'+id+'/index.html"><img src="'+id+'.jpg" alt=""><h3>'+title+'<span>↗</span></h3><p>'+desc+'</p></a></article>').join('');
 const buttons=document.querySelectorAll('button');
 buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach(v=>v.setAttribute('aria-pressed',v===b));document.querySelectorAll('article').forEach(a=>a.hidden=!!i&&+a.dataset.type!==i)});
